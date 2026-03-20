@@ -1,16 +1,43 @@
-## Hi there 👋
+# Toni Berraquero
 
-<!--
-**xpsseo-sketch/xpsseo-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Building https://berraquero.com
 
-Here are some ideas to get you started:
+AI · Automation · Productivity · Digital Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 What I'm doing
+
+- Building a fully automated content platform  
+- Working on AI-driven publishing systems  
+- Creating scalable SEO structures  
+- Optimizing workflows and automation  
+
+---
+
+## ⚙️ Current focus
+
+- AI content generation  
+- Multi-language systems  
+- SEO optimization  
+- Automation pipelines  
+
+---
+
+## 🌐 Main project
+
+👉 https://berraquero.com
+
+---
+
+## 💡 Philosophy
+
+No fluff.  
+No generic content.  
+Only useful and practical information.
+
+---
+
+## 📩 Contact
+
+toni@berraquero.com
