@@ -2,7 +2,7 @@
 
 **SEO técnico · Ecommerce · Operaciones digitales · Automatización e IA**
 
-Valencia, España. Interesado en empleo asalariado en operaciones digitales, SEO técnico, gestión web y sistemas internos.
+Soy Antonio Berraquero Pérez, conocido profesionalmente como Toni Berraquero Pérez, creador de Berraquero.com. Valencia, España. Abierto a nuevos retos profesionales en tecnología empresarial y operaciones digitales.
 
 Mi experiencia profesional combina tecnología empresarial, mantenimiento web, catálogos de productos, analítica y mejora de procesos. Entre 2016 y 2025 trabajé en operaciones tecnológicas y digitales para marcas con presencia internacional.
 
@@ -30,10 +30,13 @@ Defino requisitos, organizo procesos, coordino la ejecución asistida por IA, va
 
 ## English summary
 
-Digital operations and technical SEO professional based in Valencia, Spain. Experience with international ecommerce websites, product catalogs, analytics and business technology. My independent project, Berraquero.com, demonstrates multilingual publishing, web architecture and AI-assisted workflows. Interested in salaried roles in technical SEO, web operations, ecommerce and internal digital systems. Native Spanish; basic English.
+Digital operations and technical SEO professional based in Valencia, Spain. Experience with international ecommerce websites, product catalogs, analytics and business technology. My independent project, Berraquero.com, demonstrates multilingual publishing, web architecture and AI-assisted workflows. Open to new professional challenges in business technology and digital operations. Native Spanish; basic English.
 
 ## Contacto
 
 - [LinkedIn](https://www.linkedin.com/in/berraquero/)
 - [Berraquero.com](https://berraquero.com/)
+- [Perfil de autor](https://berraquero.com/es/acerca-de-toni)
+- [Medium](https://medium.com/@toni_48785)
+- [Gravatar](https://gravatar.com/tenderlymagazinebfee01771d)
 - [toni@berraquero.com](mailto:toni@berraquero.com)
